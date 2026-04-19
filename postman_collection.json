@@ -1,0 +1,169 @@
+{
+  "info": {
+    "_postman_id": "b5b7d8b3-6c45-4bf7-8aa0-e66a5e6fe723",
+    "name": "MERN Auth APIs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54142177",
+    "_collection_link": "https://go.postman.co/collection/54142177-b5b7d8b3-6c45-4bf7-8aa0-e66a5e6fe723?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Register API",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"test@gmail.com\",\r\n  \"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/auth/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login API",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"test@gmail.com\",\r\n  \"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Product API",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZTRlZTZkNWNkY2UyYWVmMGZhM2FkMCIsImlhdCI6MTc3NjYxMzU0NCwiZXhwIjoxNzc2Njk5OTQ0fQ.TX6EPYeFG_SqzoBrOCvGHBD85ylum70PrlNXcfd1Z_8",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "name",
+              "value": "phone",
+              "type": "text",
+              "uuid": "b552b196-7547-402b-8adf-9fa4a45e81ae"
+            },
+            {
+              "key": "price",
+              "value": "1000",
+              "type": "text",
+              "uuid": "ba04b62f-c2ad-4d0b-99b6-e32712383847"
+            },
+            {
+              "key": "image",
+              "type": "file",
+              "uuid": "9c18c808-1722-47e0-ab68-5d5566f37047",
+              "src": "postman-cloud:///1f13c021-16ee-4f00-855c-a4c7f4ec9c33"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Products API",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/products",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "products"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Payment API",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"amount\": 500\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/payment",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "payment"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
